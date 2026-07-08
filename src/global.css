@@ -1,0 +1,14 @@
+@keyframes aiOrbPulse {
+  0%,100%{
+    transform:scale(1);
+    filter:brightness(1);
+  }
+  50%{
+    transform:scale(1.08);
+    filter:brightness(1.15);
+  }
+}
+
+.ai-navbar-orb{
+  animation: aiOrbPulse 2.8s ease-in-out infinite;
+}
